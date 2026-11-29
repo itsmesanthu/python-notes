@@ -44,6 +44,7 @@ result = list(map(lambda x: x * x, numbers))
 
 print(result)
 
+
 # Output:
 # [1, 4, 9, 16, 25]
 
