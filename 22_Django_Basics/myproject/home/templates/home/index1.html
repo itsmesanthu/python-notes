@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my profile</title>
+</head>
+<body>
+    
+    <h1>Welcome {{ name }}!</h1>
+
+    <p>Age: {{ age }}</p>
+
+    <p>Career Goal: {{ job }}</p>
+    <h1>My Result</h1>
+
+<p>Marks: {{ marks }}</p>
+
+{% if marks >= 35 %}
+    <h2>You Passed!</h2>
+{% else %}
+    <h2>You Failed!</h2>
+{% endif %}
+<h1>My Technical Skills</h1>
+<ul>{% for skill in skills %}
+    <li>{{skill| upper}}</li>
+    {% endfor %}
+</ul>
+</body>
+</html>
